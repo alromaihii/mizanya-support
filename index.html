@@ -135,11 +135,27 @@
                 </div>
                 <div class="feature-card">
                     <h3>&#127991; Smart categories</h3>
-                    <p>200+ Bahraini merchants recognised automatically. Every correction becomes a rule.</p>
+                    <p>700+ shops in Bahrain and online recognised automatically. Every correction becomes a rule.</p>
                 </div>
                 <div class="feature-card">
                     <h3>&#128202; Monthly report</h3>
-                    <p>Donut chart, tap any category for every payment, and where you overspent and why.</p>
+                    <p>Where the money went, what stands out this month, and month-by-month history for every category.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>&#10024; Ask Mizanya</h3>
+                    <p>Ask “Can I afford a 40 BHD dinner on Friday?” and get the answer from your own numbers, on your iPhone. Needs Apple Intelligence; English for now.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>&#128176; Savings &amp; investments</h3>
+                    <p>Savings goal, savings account balances, investments you add yourself, and how much of your salary you save.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>&#9878;&#65039; Balance check</h3>
+                    <p>If an SMS never arrived, Mizanya notices the gap in your balance, adds bank fees by itself and asks about the rest.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>&#128065; Hide balances &amp; Face ID</h3>
+                    <p>Hide amounts and show them with Face ID, or lock the whole app.</p>
                 </div>
                 <div class="feature-card">
                     <h3>&#129309; Friends paying back</h3>
@@ -169,20 +185,23 @@
                 <li>In Mizanya, tap <strong>Add the Mizanya shortcut</strong>, read what it does, then tap <strong>Open in Shortcuts</strong>.</li>
                 <li>Tap <strong>Add Shortcut</strong>. It has one step: <em>Log Shortcut Input in Mizanya</em>.</li>
             </ol>
-            <h3>2. Create one automation per bank</h3>
+            <h3>2. Switch on your bank's automation</h3>
+            <p><strong>iOS 27:</strong> the shortcut comes with one automation per bank. Open Shortcuts &rsaquo; <strong>Automation</strong> and switch on the ones for your banks. Leave the others off.</p>
+            <p><strong>iOS 26 and earlier:</strong> create one automation per bank:</p>
             <ol class="steps">
                 <li>Shortcuts &rsaquo; <strong>Automation</strong> &rsaquo; <strong>+</strong> &rsaquo; <strong>Message</strong>.</li>
                 <li><strong>Sender</strong>: your bank, spelled exactly as in Messages (e.g. AlSalamBank, BisB). Leave “Message Contains” empty.</li>
                 <li>On the automation page, tap the row under <strong>Do</strong> and pick <strong>Mizanya SMS</strong> under My Shortcuts.</li>
                 <li>Set <strong>Run Immediately</strong>, then tap <strong>Done</strong>.</li>
             </ol>
-            <p>Using two banks? Add the shortcut once, then repeat part 2 for each bank.</p>
+            <p>Using two banks? Add the shortcut once, then repeat part 2 for each bank. In Mizanya, Settings &rsaquo; <strong>Check your setup</strong> shows what a correct automation looks like.</p>
         </div>
 
         <!-- Banks -->
         <div class="section" id="banks">
             <h2><span class="icon">&#127974;</span> Supported banks</h2>
-            <p><strong>Al Salam Bank</strong> and <strong>Bahrain Islamic Bank (BisB)</strong>. More Bahraini banks are planned.</p>
+            <p>Built in: <strong>Al Salam Bank</strong>, <strong>Bahrain Islamic Bank (BisB)</strong> and <strong>ilaBank</strong>. Fawri+ transfers from <strong>NBB</strong> and <strong>KFH</strong> are recognised too.</p>
+            <p>Other Bahraini banks: Mizanya reads the message automatically (with Apple Intelligence on supported iPhones) and asks you to check a new format once. After that, messages like it are read on their own.</p>
             <p style="font-size: 0.85rem;">Mizanya is an independent app and is not affiliated with, endorsed by or connected to any bank, Benefit or Apple. Bank names are used only to describe which SMS formats are supported.</p>
         </div>
 
@@ -195,6 +214,7 @@
                 <span class="tech-tag">App Intents</span>
                 <span class="tech-tag">Swift Charts</span>
                 <span class="tech-tag">Shortcuts</span>
+                <span class="tech-tag">Apple Foundation Models</span>
             </div>
         </div>
 
@@ -223,11 +243,15 @@
             </div>
             <div class="faq-item">
                 <strong>Can I try it without setting anything up?</strong>
-                <p>Yes. On the Home screen tap “Try with sample data”. It loads made-up transactions you can remove any time in Settings.</p>
+                <p>Yes. On the Home screen tap “Try with sample data”. It loads made-up transactions; tap <strong>Remove</strong> at the top of Home to clear them.</p>
             </div>
             <div class="faq-item">
                 <strong>How do I stop it or remove my data?</strong>
-                <p>Delete the automation or the Mizanya SMS shortcut in the Shortcuts app. In Mizanya, Settings &rsaquo; Delete all data removes everything.</p>
+                <p>Delete the automation or the Mizanya SMS shortcut in the Shortcuts app. Deleting the Mizanya app removes everything it stored. To keep a copy first, use Settings &rsaquo; <strong>Export CSV</strong>.</p>
+            </div>
+            <div class="faq-item">
+                <strong>I don't see Ask Mizanya (&#10024;) on Home.</strong>
+                <p>It needs an iPhone with Apple Intelligence (iPhone 15 Pro or newer) with Apple Intelligence turned on and fully downloaded, and Mizanya in English for now. Settings &rsaquo; <strong>Apple Intelligence</strong> in Mizanya shows what is missing.</p>
             </div>
             <div class="faq-item">
                 <strong>How do I report a bug or a message that isn't recognised?</strong>
@@ -246,19 +270,28 @@
 
             <div class="policy">
                 <h3>Privacy Policy</h3>
-                <p class="date">Last updated: 11 October 2026</p>
+                <p class="date">Last updated: 1 November 2026</p>
                 <p><strong>Everything stays on your iPhone.</strong> Mizanya has no server, no account and no sign-in, and collects no data. Nothing about you or your spending is sent to us or to anyone else. There is no tracking, advertising or analytics.</p>
                 <h3>What Mizanya processes</h3>
-                <p>If you set up the optional automation in Apple's Shortcuts app, the text of SMS messages from the bank senders you choose is passed to Mizanya. Mizanya reads the amount, merchant, date, the last digits of the account and the balance, and saves the transaction on your device only. You can also paste bank messages yourself and add categories and notes.</p>
+                <p>If you set up the optional automation in Apple's Shortcuts app, the text of SMS messages from the bank senders you choose is passed to Mizanya. Mizanya reads the amount, merchant, date, the last digits of the account and the balance, and saves the transaction on your device only. You can add categories, notes, budgets, savings goals and investments yourself; these are stored the same way.</p>
+                <p>A bank message in a format Mizanya doesn't know yet is kept on your iPhone under Settings &rsaquo; Messages not read, so it can be read after an update. It is only sent to us if you choose to share it yourself, and you can delete these messages there at any time.</p>
                 <p>Mizanya does not read any of your other messages; does not ask for or store bank passwords, card numbers, PINs or one-time codes (one-time-password messages are discarded without being saved); does not connect to your bank; and does not send any of this information over the internet.</p>
                 <h3>Where your data is stored</h3>
                 <p>Transactions, categories, rules and settings are stored in Mizanya's private storage on your iPhone. They are included in your device backups (iCloud or computer) according to your own backup settings, which Apple encrypts and controls.</p>
                 <h3>On-device intelligence</h3>
-                <p>On supported iPhones with Apple Intelligence turned on, Mizanya may ask Apple's on-device model to suggest a category for an unknown merchant name. This runs entirely on your iPhone; Mizanya does not send the merchant name to us or to any server.</p>
+                <p>On supported iPhones with Apple Intelligence turned on, Mizanya uses Apple's on-device model to:</p>
+                <ul>
+                    <li>suggest a category for an unknown merchant name;</li>
+                    <li>read a bank message in a format Mizanya doesn't know yet (you confirm the result before it counts);</li>
+                    <li>answer the questions you type in Ask Mizanya, using your own transactions and budget.</li>
+                </ul>
+                <p>All of this runs on your iPhone. Your questions, messages and transactions are not sent to us, to Apple or to any server.</p>
+                <h3>Face ID</h3>
+                <p>If you turn on the Face ID lock or show hidden balances with Face ID, iOS checks your face or passcode. Mizanya only learns whether the check succeeded and never sees your face data.</p>
                 <h3>Notifications</h3>
                 <p>All notifications are created on your iPhone. No notification content passes through any server.</p>
                 <h3>Deleting your data</h3>
-                <p>Settings &rsaquo; Delete all data removes every transaction and rule immediately. Deleting the app removes everything it stored. To stop new messages reaching Mizanya, delete the automation or the Mizanya SMS shortcut in the Shortcuts app.</p>
+                <p>Deleting the app removes everything it stored. You can delete a single transaction in Activity, a rule in Settings &rsaquo; Rules you taught Mizanya, and unread messages in Settings &rsaquo; Messages not read. Settings &rsaquo; Export CSV creates a file only you can share. To stop new messages reaching Mizanya, delete the automation or the Mizanya SMS shortcut in the Shortcuts app.</p>
                 <h3>Children</h3>
                 <p>Mizanya is not directed at children under 13.</p>
                 <h3>Changes</h3>
@@ -269,19 +302,28 @@
 
             <div class="policy rtl" id="privacy-ar" lang="ar">
                 <h3>سياسة الخصوصية</h3>
-                <p class="date">آخر تحديث: 11 أكتوبر 2026</p>
+                <p class="date">آخر تحديث: 1 نوفمبر 2026</p>
                 <p><strong>كل شيء يبقى على جهازك.</strong> لا يوجد لميزانية خادم ولا حساب ولا تسجيل دخول، ولا يجمع التطبيق أي بيانات. لا يُرسل أي شيء عنك أو عن مصروفك إلينا أو إلى أي جهة. لا تتبّع ولا إعلانات ولا تحليلات.</p>
                 <h3>ما يعالجه التطبيق</h3>
-                <p>إذا أعددت الأتمتة الاختيارية في تطبيق الاختصارات من آبل، يُرسل نص الرسائل الواردة من البنوك التي تختارها فقط إلى ميزانية. يقرأ التطبيق المبلغ والتاجر والتاريخ وآخر أرقام الحساب والرصيد، ويحفظ العملية على جهازك فقط. ويمكنك أيضاً لصق رسائل البنك بنفسك وإضافة الفئات والملاحظات.</p>
+                <p>إذا أعددت الأتمتة الاختيارية في تطبيق الاختصارات من آبل، يُرسل نص الرسائل الواردة من البنوك التي تختارها فقط إلى ميزانية. يقرأ التطبيق المبلغ والتاجر والتاريخ وآخر أرقام الحساب والرصيد، ويحفظ العملية على جهازك فقط. ويمكنك إضافة الفئات والملاحظات والميزانيات وأهداف الادخار والاستثمارات بنفسك، وتُحفظ بالطريقة نفسها.</p>
+                <p>رسالة البنك بصيغة لا تعرفها ميزانية بعد تُحفظ على جهازك في الإعدادات ‹ رسائل لم تُقرأ، لتُقرأ بعد التحديث. لا تُرسل إلينا إلا إذا اخترت مشاركتها بنفسك، ويمكنك حذفها من هناك في أي وقت.</p>
                 <p>لا يقرأ التطبيق أي رسائل أخرى؛ ولا يطلب أو يحفظ كلمات مرور البنك أو أرقام البطاقات أو الرمز السري أو رموز التحقق (تُتجاهل رسائل رمز التحقق ولا تُحفظ)؛ ولا يتصل ببنكك؛ ولا يرسل هذه المعلومات عبر الإنترنت.</p>
                 <h3>أين تُحفظ بياناتك</h3>
                 <p>تُحفظ العمليات والفئات والقواعد والإعدادات في مساحة التطبيق الخاصة على جهازك، وتدخل ضمن النسخ الاحتياطية لجهازك حسب إعداداتك، والتي تشفّرها آبل وتتحكم بها.</p>
                 <h3>الذكاء على الجهاز</h3>
-                <p>على أجهزة الآيفون المدعومة مع تفعيل Apple Intelligence، قد يطلب التطبيق من نموذج آبل الموجود على الجهاز اقتراح فئة لاسم تاجر غير معروف. يتم ذلك بالكامل على جهازك، ولا يرسل التطبيق اسم التاجر إلينا أو إلى أي خادم.</p>
+                <p>على أجهزة الآيفون المدعومة مع تفعيل Apple Intelligence، يستخدم التطبيق نموذج آبل الموجود على الجهاز من أجل:</p>
+                <ul>
+                    <li>اقتراح فئة لاسم تاجر غير معروف؛</li>
+                    <li>قراءة رسالة بنك بصيغة غير معروفة بعد (وتؤكد أنت النتيجة قبل احتسابها)؛</li>
+                    <li>الإجابة عن الأسئلة التي تكتبها في «اسأل ميزانية» من عملياتك وميزانيتك.</li>
+                </ul>
+                <p>يتم كل ذلك على جهازك. لا تُرسل أسئلتك ولا رسائلك ولا عملياتك إلينا ولا إلى آبل ولا إلى أي خادم.</p>
+                <h3>Face ID</h3>
+                <p>إذا فعّلت القفل بـ Face ID أو عرضت الأرصدة المخفية بـ Face ID، يتحقق نظام iOS من وجهك أو رمز الدخول. تعرف ميزانية فقط إن نجح التحقق، ولا ترى بيانات وجهك أبداً.</p>
                 <h3>الإشعارات</h3>
                 <p>تُنشأ كل الإشعارات على جهازك، ولا يمر أي محتوى منها عبر أي خادم.</p>
                 <h3>حذف بياناتك</h3>
-                <p>الإعدادات &lsaquo; حذف كل البيانات يحذف كل العمليات والقواعد فوراً، وحذف التطبيق يحذف كل ما حفظه. ولإيقاف وصول الرسائل الجديدة احذف الأتمتة أو اختصار Mizanya SMS من تطبيق الاختصارات.</p>
+                <p>حذف التطبيق يحذف كل ما حفظه. ويمكنك حذف عملية واحدة من العمليات، وقاعدة من الإعدادات ‹ قواعد علّمتها لميزانية، والرسائل غير المقروءة من الإعدادات ‹ رسائل لم تُقرأ. والإعدادات ‹ تصدير CSV ينشئ ملفاً لا يشاركه أحد غيرك. ولإيقاف وصول الرسائل الجديدة احذف الأتمتة أو اختصار Mizanya SMS من تطبيق الاختصارات.</p>
                 <h3>الأطفال</h3>
                 <p>التطبيق غير موجّه للأطفال دون 13 عاماً.</p>
                 <h3>التغييرات</h3>
