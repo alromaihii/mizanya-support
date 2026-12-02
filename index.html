@@ -97,7 +97,7 @@
             <h1>Mizanya</h1>
             <p class="subtitle">Your bank SMS, turned into a daily spending number</p>
             <div class="badges">
-                <span class="badge badge-ios">iOS 17+</span>
+                <span class="badge badge-ios">iOS 27</span>
                 <span class="badge badge-lang">English · العربية</span>
                 <span class="badge badge-private">On-device only</span>
             </div>
@@ -142,6 +142,10 @@
                     <p>Where the money went, what stands out this month, and month-by-month history for every category.</p>
                 </div>
                 <div class="feature-card">
+                    <h3>&#128197; Monthly bills</h3>
+                    <p>Fuel, subscriptions, bills and rent are set aside at the start of the month, so paying them doesn't eat into that day's number.</p>
+                </div>
+                <div class="feature-card">
                     <h3>&#10024; Ask Mizanya</h3>
                     <p>Ask “Can I afford a 40 BHD dinner on Friday?” and get the answer from your own numbers, on your iPhone. Needs Apple Intelligence; English for now.</p>
                 </div>
@@ -182,19 +186,21 @@
             <p>iOS does not let apps read your messages, so Mizanya uses Apple's Shortcuts app. The in-app guide shows every screen; this is the summary.</p>
             <h3>1. Add the Mizanya shortcut (one tap)</h3>
             <ol class="steps">
-                <li>In Mizanya, tap <strong>Add the Mizanya shortcut</strong>, read what it does, then tap <strong>Open in Shortcuts</strong>.</li>
-                <li>Tap <strong>Add Shortcut</strong>. It has one step: <em>Log Shortcut Input in Mizanya</em>.</li>
+                <li>In Mizanya, tap <strong>Open the Mizanya shortcut</strong>, read what it does, then open it in Shortcuts.</li>
+                <li>Tap <strong>Add Shortcut</strong>. It comes with one automation for each bank, switched off.</li>
             </ol>
-            <h3>2. Switch on your bank's automation</h3>
-            <p><strong>iOS 27:</strong> the shortcut comes with one automation per bank. Open Shortcuts &rsaquo; <strong>Automation</strong> and switch on the ones for your banks. Leave the others off.</p>
-            <p><strong>iOS 26 and earlier:</strong> create one automation per bank:</p>
+            <h3>2. Switch on your bank</h3>
             <ol class="steps">
-                <li>Shortcuts &rsaquo; <strong>Automation</strong> &rsaquo; <strong>+</strong> &rsaquo; <strong>Message</strong>.</li>
-                <li><strong>Sender</strong>: your bank, spelled exactly as in Messages (e.g. AlSalamBank, BisB). Leave “Message Contains” empty.</li>
-                <li>On the automation page, tap the row under <strong>Do</strong> and pick <strong>Mizanya SMS</strong> under My Shortcuts.</li>
-                <li>Set <strong>Run Immediately</strong>, then tap <strong>Done</strong>.</li>
+                <li>In Shortcuts, tap <strong>&lsaquo;</strong> at the top left, then <strong>Automation</strong>.</li>
+                <li>Switch on the automation for each bank that texts you, e.g. <em>When I Get a Message From AlSalamBank</em>. Leave the others off.</li>
             </ol>
-            <p>Using two banks? Add the shortcut once, then repeat part 2 for each bank. In Mizanya, Settings &rsaquo; <strong>Check your setup</strong> shows what a correct automation looks like.</p>
+            <h3>3. Test it (from version 1.2)</h3>
+            <ol class="steps">
+                <li>In Mizanya, go to Settings &rsaquo; <strong>Check your setup</strong> and tap <strong>Test the shortcut</strong>. No payment needed.</li>
+                <li>If iOS asks to allow Mizanya SMS to send to Mizanya, tap <strong>Always Allow</strong>. You get “✓ The shortcut works”.</li>
+            </ol>
+            <p>Your bank isn't in the list? Open the Mizanya SMS shortcut, add an automation (Message), and set Sender to your bank's name exactly as on its SMS.</p>
+            <p style="font-size: 0.85rem;">On iOS 26 or earlier (Mizanya 1.1): make one automation per bank in Shortcuts &rsaquo; Automation &rsaquo; <strong>+</strong> &rsaquo; Message, with your bank as Sender, <strong>Run Immediately</strong>, running Mizanya SMS.</p>
         </div>
 
         <!-- Banks -->
@@ -223,7 +229,7 @@
             <h2><span class="icon">&#10067;</span> FAQ</h2>
             <div class="faq-item">
                 <strong>What devices are supported?</strong>
-                <p>iPhone running iOS 17 or later. Newer iOS versions get extra touches such as Liquid Glass on iOS 26.</p>
+                <p>iPhone with iOS 27, where setup is one tap. Version 1.1 still runs on iOS 17 to 26; from version 1.2 Mizanya needs iOS 27.</p>
             </div>
             <div class="faq-item">
                 <strong>Can Mizanya read my other messages?</strong>
@@ -235,7 +241,11 @@
             </div>
             <div class="faq-item">
                 <strong>Nothing arrives after a payment. What should I check?</strong>
-                <p>Check the Sender spelling in your automation (one wrong letter stops it), that Do is set to the Mizanya SMS shortcut, and that the automation is set to Run Immediately.</p>
+                <p>First tap <strong>Test the shortcut</strong> in Settings &rsaquo; Check your setup. If the test works, the automation isn't running: open your bank's automation in Shortcuts and check that its switch is on, that <strong>Run Immediately</strong> is chosen (not “Run After Confirmation”), and that the Sender is spelled exactly as on your bank's SMS (one wrong letter stops it). Also check your bank really sent an SMS: some transfers don't get one.</p>
+            </div>
+            <div class="faq-item">
+                <strong>The shortcut says “from Nowhere” and the box after “Log” looks empty.</strong>
+                <p>That's correct. “Nowhere” only means the shortcut isn't in the Share menu; the automation still passes the SMS in. On a narrow screen the blue <em>Shortcut Input</em> moves to the next line, so the box looks empty, but it isn't.</p>
             </div>
             <div class="faq-item">
                 <strong>A box asking for “Message” pops up.</strong>
