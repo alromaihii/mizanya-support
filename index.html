@@ -64,6 +64,8 @@
         .steps li::before { content: counter(step); position: absolute; left: 16px; top: 12px; width: 26px; height: 26px; border-radius: 50%; background: #0f766e; color: #fff; font-weight: 700; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; }
 
         /* FAQ */
+        .rtl .steps li { padding: 12px 56px 12px 16px; }
+        .rtl .steps li::before { left: auto; right: 16px; }
         .faq-item { margin-bottom: 18px; padding: 14px 16px; background: #ffffff; border: 1px solid #dde5e2; border-radius: 10px; }
         .faq-item strong { color: #10201b; display: block; margin-bottom: 4px; font-size: 0.9rem; }
         .faq-item p { font-size: 0.85rem; color: #5b6b65; margin: 0; }
@@ -109,6 +111,7 @@
             <a href="#features">Features</a>
             <a href="#setup">Setup</a>
             <a href="#banks">Banks</a>
+            <a href="#alsalam-cards">Al Salam cards</a>
             <a href="#faq">FAQ</a>
             <a href="#privacy">Privacy</a>
             <a href="#contact">Contact</a>
@@ -135,7 +138,7 @@
                 </div>
                 <div class="feature-card">
                     <h3>&#127991; Smart categories</h3>
-                    <p>700+ shops in Bahrain and online recognised automatically. Every correction becomes a rule.</p>
+                    <p>700+ shops in Bahrain and online recognised automatically. Every correction becomes a rule, and from version 1.5 you can make your own categories.</p>
                 </div>
                 <div class="feature-card">
                     <h3>&#128202; Monthly report</h3>
@@ -166,6 +169,14 @@
                     <p>Fawri+ repayments after a shared bill are matched, so you see only your share.</p>
                 </div>
                 <div class="feature-card">
+                    <h3>&#128179; Credit &amp; prepaid cards</h3>
+                    <p>What you buy counts once. Paying the card's bill, or adding money to a prepaid card, never counts as spending. From version 1.5.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>&#9992;&#65039; Trips with friends</h3>
+                    <p>A separate travel budget. Split payments with your group and see who owes whom at the end.</p>
+                </div>
+                <div class="feature-card">
                     <h3>&#128260; Own transfers & refunds</h3>
                     <p>Moving money between your own accounts and refunds never count as spending.</p>
                 </div>
@@ -193,6 +204,7 @@
             <ol class="steps">
                 <li>In Shortcuts, tap <strong>&lsaquo;</strong> at the top left, then <strong>Automation</strong>.</li>
                 <li>Switch on the automation for each bank that texts you, e.g. <em>When I Get a Message From AlSalamBank</em>. Leave the others off.</li>
+                <li><strong>Al Salam uses two names:</strong> turn on both <em>AlSalamBank</em> and <em>ALSALAMBANK</em> (from version 1.5). The second one sends the messages for Visa cards. <a href="#alsalam-cards">More</a></li>
             </ol>
             <h3>3. Test it (from version 1.2)</h3>
             <ol class="steps">
@@ -206,9 +218,40 @@
         <!-- Banks -->
         <div class="section" id="banks">
             <h2><span class="icon">&#127974;</span> Supported banks</h2>
-            <p>Built in: <strong>Al Salam Bank</strong>, <strong>Bahrain Islamic Bank (BisB)</strong> and <strong>ilaBank</strong>. Fawri+ transfers from <strong>NBB</strong> and <strong>KFH</strong> are recognised too.</p>
+            <p>Built in: <strong>Al Salam Bank</strong>, <strong>Bahrain Islamic Bank (BisB)</strong>, <strong>ilaBank</strong>, <strong>NBB</strong> and <strong>KFH</strong>.</p>
             <p>Other Bahraini banks: Mizanya reads the message automatically (with Apple Intelligence on supported iPhones) and asks you to check a new format once. After that, messages like it are read on their own.</p>
             <p style="font-size: 0.85rem;">Mizanya is an independent app and is not affiliated with, endorsed by or connected to any bank, Benefit or Apple. Bank names are used only to describe which SMS formats are supported.</p>
+        </div>
+
+        <!-- Al Salam cards -->
+        <div class="section" id="alsalam-cards">
+            <h2><span class="icon">&#128179;</span> Al Salam Visa cards</h2>
+            <p>Al Salam sends the messages for Visa cards from <strong>ALSALAMBANK</strong>, in capitals. Your iPhone treats it as a different sender from <strong>AlSalamBank</strong>, so shortcuts added before version 1.5 don't pass those messages on.</p>
+            <h3>If you set Mizanya up before version 1.5</h3>
+            <p>Update Mizanya and open it. It shows these steps with the link:</p>
+            <ol class="steps">
+                <li><strong>Delete the old shortcut.</strong> In Shortcuts, touch and hold <em>Mizanya SMS</em>, then tap Delete. Your payments in Mizanya stay.</li>
+                <li><strong>Add the new one</strong> from the link in Mizanya, then tap <strong>Add Shortcut</strong>.</li>
+                <li><strong>Turn on your banks again.</strong> In Shortcuts, tap <strong>&lsaquo;</strong>, then <strong>Automation</strong>. Turn on <em>AlSalamBank</em>, <em>ALSALAMBANK</em> and any other bank you use.</li>
+            </ol>
+            <p><strong>Don't skip the last step.</strong> The switches start off, and no payment is logged until they're on.</p>
+            <p>No Al Salam Visa card? You don't need to change anything.</p>
+            <p style="font-size: 0.85rem;">Messages that arrived before you turned ALSALAMBANK on can't be added afterwards. New ones are logged as they arrive.</p>
+
+            <div class="policy rtl" lang="ar">
+                <h3>بطاقات فيزا من بنك السلام</h3>
+                <p>يرسل بنك السلام رسائل بطاقات فيزا من <strong>ALSALAMBANK</strong> بأحرف كبيرة. يعدّه الآيفون مُرسلاً مختلفاً عن <strong>AlSalamBank</strong>، لذلك لا تمرّر الاختصارات المضافة قبل الإصدار 1.5 تلك الرسائل.</p>
+                <h3>إذا أعددت ميزانية قبل الإصدار 1.5</h3>
+                <p>حدّث ميزانية وافتحها، وستعرض لك هذه الخطوات مع الرابط:</p>
+                <ol class="steps">
+                    <li><strong>احذف الاختصار القديم.</strong> في تطبيق الاختصارات، اضغط مطولاً على <bdi>Mizanya SMS</bdi> ثم اضغط حذف. تبقى مدفوعاتك في ميزانية.</li>
+                    <li><strong>أضف الجديد</strong> من الرابط في ميزانية، ثم اضغط «إضافة الاختصار».</li>
+                    <li><strong>شغّل بنوكك من جديد.</strong> في تطبيق الاختصارات، اضغط سهم الرجوع في الأعلى ثم الأتمتة. شغّل <bdi>AlSalamBank</bdi> و<bdi>ALSALAMBANK</bdi> وأي بنك آخر تستخدمه.</li>
+                </ol>
+                <p><strong>لا تتجاوز الخطوة الأخيرة.</strong> المفاتيح تأتي مغلقة، ولن تُسجَّل أي دفعة حتى تشغّلها.</p>
+                <p>ليست لديك بطاقة فيزا من السلام؟ لا تحتاج إلى تغيير أي شيء.</p>
+                <p>الرسائل التي وصلت قبل تشغيل <bdi>ALSALAMBANK</bdi> لا يمكن إضافتها لاحقاً، أما الجديدة فتُسجَّل عند وصولها.</p>
+            </div>
         </div>
 
         <!-- Tech -->
@@ -242,6 +285,14 @@
             <div class="faq-item">
                 <strong>Nothing arrives after a payment. What should I check?</strong>
                 <p>First tap <strong>Test the shortcut</strong> in Settings &rsaquo; Check your setup. If the test works, the automation isn't running: open your bank's automation in Shortcuts and check that its switch is on, that <strong>Run Immediately</strong> is chosen (not “Run After Confirmation”), and that the Sender is spelled exactly as on your bank's SMS (one wrong letter stops it). Also check your bank really sent an SMS: some transfers don't get one.</p>
+            </div>
+            <div class="faq-item">
+                <strong>My Al Salam account works, but my Visa card payments don't appear.</strong>
+                <p>The card's messages come from a second sender, ALSALAMBANK. See <a href="#alsalam-cards">Al Salam Visa cards</a>.</p>
+            </div>
+            <div class="faq-item">
+                <strong>Why doesn't paying my credit card count as spending?</strong>
+                <p>Because what you bought with it already counted on the day you bought it. Counting the bill too would count it twice. Tap the bill in Activity to see what was bought with the card since the one before.</p>
             </div>
             <div class="faq-item">
                 <strong>The shortcut says “from Nowhere” and the box after “Log” looks empty.</strong>
